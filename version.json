@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
+  "versionCode": 7,
   "versionName": "1.0.0",
   "apkUrl": "https://github.com/onetoner/aufwandsapp-download/releases/download/live/aufwandsapp.apk",
-  "notes": "Skizze: Das Eigenschaften- bzw. Objekt-Panel lässt sich jetzt ein- und ausklappen und ist schmaler – auf kleineren Tablets bleibt mehr Platz zum Zeichnen. Neu im SHK-Bereich: Küchen-Objekte (Spüle, Doppelspüle, Geschirrspüler, Herd, Kühlschrank, Arbeitsplatte). PDF-Dateien erhalten jetzt einen eindeutigen Namen aus Projektname und Datum."
+  "notes": "PDF speichern: Tippe auf das PDF-Symbol und wähle „Speichern“ oder „Teilen / Senden“. „Speichern“ legt das PDF mit dem richtigen Dateinamen direkt an einem Ort deiner Wahl ab – der Umweg über Drucken, bei dem der Dateiname verloren ging, entfällt. Die gleiche Auswahl gibt es auch im Archiv."
 }
