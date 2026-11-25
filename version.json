@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0.0",
+  "versionCode": 8,
+  "versionName": "1.1.0",
   "apkUrl": "https://github.com/onetoner/aufwandsapp-download/releases/download/live/aufwandsapp.apk",
-  "notes": "PDF speichern: Tippe auf das PDF-Symbol und wähle „Speichern“ oder „Teilen / Senden“. „Speichern“ legt das PDF mit dem richtigen Dateinamen direkt an einem Ort deiner Wahl ab – der Umweg über Drucken, bei dem der Dateiname verloren ging, entfällt. Die gleiche Auswahl gibt es auch im Archiv."
+  "notes": "Neu: Zetteldruck ist jetzt Teil der App. Mieterbenachrichtigungen und Aushänge drucken (Thermodrucker, Drucker oder PDF) und die Endabnahme am Tablet erfassen. Beim Start wählst du zwischen Aufwandsermittlung und Zetteldruck; wechseln geht jederzeit über den Tab „Zettel“."
 }
