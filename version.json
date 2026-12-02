@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.1.0",
+  "versionCode": 9,
+  "versionName": "1.2.0",
   "apkUrl": "https://github.com/onetoner/aufwandsapp-download/releases/download/live/aufwandsapp.apk",
-  "notes": "Neu: Zetteldruck ist jetzt Teil der App. Mieterbenachrichtigungen und Aushänge drucken (Thermodrucker, Drucker oder PDF) und die Endabnahme am Tablet erfassen. Beim Start wählst du zwischen Aufwandsermittlung und Zetteldruck; wechseln geht jederzeit über den Tab „Zettel“."
+  "notes": "Neu im Zetteldruck: Aufmaßliste mit den Bereichen Heizung, Wasser und Abwasser – Material aus der Material-DB oder frei eintragen. Zettel lassen sich zum Weiterführen an Kollegen senden (Senden-Symbol oben rechts). In Endabnahme und Aufmaßliste bleibt der aktuelle Bereich beim Blättern oben stehen."
 }
