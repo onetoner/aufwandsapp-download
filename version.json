@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.2.0",
+  "versionCode": 17,
+  "versionName": "1.2.8",
   "apkUrl": "https://github.com/onetoner/aufwandsapp-download/releases/download/live/aufwandsapp.apk",
-  "notes": "Neu im Zetteldruck: Aufmaßliste mit den Bereichen Heizung, Wasser und Abwasser – Material aus der Material-DB oder frei eintragen. Zettel lassen sich zum Weiterführen an Kollegen senden (Senden-Symbol oben rechts). In Endabnahme und Aufmaßliste bleibt der aktuelle Bereich beim Blättern oben stehen."
+  "notes": "Im Zetteldruck kannst du jetzt Urlaubsantr\u00e4ge ausf\u00fcllen, auf dem Ger\u00e4t unterschreiben, drucken und als PDF teilen. Au\u00dferdem gibt es eine Suche in der Aufma\u00dfliste, Materialpakete und die \u00dcbernahme von Auftragsdaten aus Inform."
 }
