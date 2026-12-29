@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "1.2.8",
+  "versionCode": 18,
+  "versionName": "1.2.9",
   "apkUrl": "https://github.com/onetoner/aufwandsapp-download/releases/download/live/aufwandsapp.apk",
-  "notes": "Im Zetteldruck kannst du jetzt Urlaubsantr\u00e4ge ausf\u00fcllen, auf dem Ger\u00e4t unterschreiben, drucken und als PDF teilen. Au\u00dferdem gibt es eine Suche in der Aufma\u00dfliste, Materialpakete und die \u00dcbernahme von Auftragsdaten aus Inform."
+  "notes": "Neu im Zetteldruck ist die Inventur mit 153 Positionen in acht Materialgruppen. Du kannst Mengen und Bemerkungen erfassen oder die Liste leer ausdrucken. Deine Eintr\u00e4ge bleiben beim Leerdruck erhalten."
 }
